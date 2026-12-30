@@ -62,7 +62,8 @@
           "data": "content/projects/longboard-revival/photos/b657f08409762a69312e5d81.webp",
           "caption": ""
         }
-      ]
+      ],
+      "layout": "carousel"
     },
     {
       "type": "cad",
