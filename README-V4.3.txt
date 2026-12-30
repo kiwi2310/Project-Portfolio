@@ -1,0 +1,1 @@
+Replace site.js and Project-Editor.html in your repository root. Keep projects.js, blocks.js, style.css, content and deploy.yml unchanged. Categories are comma-separated in both editor and project.md. All is reserved. Commit and push; refresh after deployment.
