@@ -70,6 +70,32 @@
       "format": "glb",
       "filename": "battery_holder.glb",
       "data": "content/projects/longboard-revival/cad/f539ff9c01c366a5d0f18611.glb"
+    },
+    {
+      "type": "heading",
+      "text": "Electronics"
+    },
+    {
+      "type": "text"
+    },
+    {
+      "type": "photo",
+      "data": ""
+    },
+    {
+      "type": "heading"
+    },
+    {
+      "type": "text",
+      "text": "Enclosure"
+    },
+    {
+      "type": "photo",
+      "data": ""
+    },
+    {
+      "type": "cad",
+      "data": ""
     }
   ]
 }
