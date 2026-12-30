@@ -13,7 +13,7 @@
     },
     {
       "type": "text",
-      "text": "The original battery pack for this board was no good which meant a new battery pack was required. This pack was made from a salvaged hover board battery pack, the cells and bms where used to create a new battery. 10 of the original 20 cells were used to make a 10S1P pack, which gave a high nominal voltage of 36V compared to the original 24V pack. The reclaimed batteries were resleeved, label then spot-welded in the pack with 3d printed battery holder. The bms for the hoverboard was then wired back in since it was a know good and save on parts cost. The battery was then covered in kapton and headshrinker to protect the battery when in the new case."
+      "text": "The original battery pack for this board was no good which meant a new battery pack was required. This pack was made from a salvaged hoverboard battery pack, the cells and bms where used to create a new battery. 10 of the 20 cells form the hoverboard pack were used to make a 10S1P pack, which gave a high nominal voltage of 36V compared to the original 24V pack. The reclaimed batteries were resleeved, label then spot-welded in the pack with 3D printed battery holder. The bms for the hoverboard was then wired back in since it was a know good and save on parts cost. The battery was then covered in kapton and headshrinker to protect the battery when in the new case."
     },
     {
       "type": "gallery",
