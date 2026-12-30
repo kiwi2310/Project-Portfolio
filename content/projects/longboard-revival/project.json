@@ -4,7 +4,71 @@
   "status": "In progress",
   "summary": "Revive dead longboard",
   "tools": "Solidworks, Arduino IDE",
-  "detail": "",
+  "detail": "Goal was to revive a dead electric longbard and have it usable. What was required was new battery pack, new electronics and a new encosure for the board. the results are that is is now a function board and is rideable, but this is not a complete project since there are some future upgrades that would be nice to have on the board",
   "cover": "",
-  "blocks": []
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Battery Pack"
+    },
+    {
+      "type": "text",
+      "text": "The original battery pack for this board was no good which meant a new battery pack was required. This pack was made from a salvaged hover board battery pack, the cells and bms where used to create a new battery. 10 of the original 20 cells were used to make a 10S1P pack, which gave a high nominal voltage of 36V compared to the original 24V pack. The reclaimed batteries were resleeved, label then spot-welded in the pack with 3d printed battery holder. The bms for the hoverboard was then wired back in since it was a know good and save on parts cost. The battery was then covered in kapton and headshrinker to protect the battery when in the new case."
+    },
+    {
+      "type": "gallery",
+      "photos": [
+        {
+          "data": "content/projects/longboard-revival/photos/d392c8daf538177e0150850f.webp",
+          "caption": ""
+        },
+        {
+          "data": "content/projects/longboard-revival/photos/976773dcc365da8af40e85b6.webp",
+          "caption": ""
+        },
+        {
+          "data": "content/projects/longboard-revival/photos/0058bb888dd1983d9842273e.webp",
+          "caption": ""
+        },
+        {
+          "data": "content/projects/longboard-revival/photos/5c57921b6c5f18229f9a6431.webp",
+          "caption": ""
+        },
+        {
+          "data": "content/projects/longboard-revival/photos/60979dc7ef714d9b4df76321.webp",
+          "caption": ""
+        },
+        {
+          "data": "content/projects/longboard-revival/photos/0edc65a629e7e2a203a13edc.webp",
+          "caption": ""
+        },
+        {
+          "data": "content/projects/longboard-revival/photos/78994853445f9bab30a7e28b.webp",
+          "caption": ""
+        },
+        {
+          "data": "content/projects/longboard-revival/photos/da65cf30fa65707e8030c5da.webp",
+          "caption": ""
+        },
+        {
+          "data": "content/projects/longboard-revival/photos/536e992921ef34e97aaa4719.webp",
+          "caption": ""
+        },
+        {
+          "data": "content/projects/longboard-revival/photos/d9738caa0de730c368537fa2.webp",
+          "caption": ""
+        },
+        {
+          "data": "content/projects/longboard-revival/photos/b657f08409762a69312e5d81.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "type": "cad",
+      "format": "glb",
+      "filename": "battery_holder.glb",
+      "data": "content/projects/longboard-revival/cad/f539ff9c01c366a5d0f18611.glb"
+    }
+  ]
 }
