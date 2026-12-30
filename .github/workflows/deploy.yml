@@ -1,29 +1,52 @@
+
 name: Deploy portfolio
+
 on:
   push:
     branches: [main]
   workflow_dispatch:
+
 permissions:
   contents: read
   pages: write
   id-token: write
+
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - run: python3 build.py
-      - run: mkdir -p public && cp index.html style.css site.js blocks.js projects.js content.generated.js public/ && cp -r content public/
-      - uses: actions/upload-pages-artifact@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Build portfolio
+        run: python3 build.py
+
+      - name: Prepare website
+        run: |
+          mkdir -p public
+          cp index.html style.css site.js blocks.js projects.js content.generated.js public/
+          cp -r content public/
+
+      - name: Upload website artifact
+        uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: public
-      - name: Deploy
+
+      - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
