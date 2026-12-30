@@ -35,3 +35,13 @@ for f in sorted((root/'content/projects').glob('*/project.md')):
     flush();projects.append(p)
 (root/'content.generated.js').write_text('window.PORTFOLIO_COPY = '+json.dumps(copy,ensure_ascii=True)+';\nwindow.MARKDOWN_PROJECTS = '+json.dumps(projects,ensure_ascii=True)+';\n',encoding='utf-8')
 print(f'Built {len(projects)} text-file projects.')
+
+# V5: only card metadata is included in the initial page.
+ids=json.loads((root/'content/projects/index.json').read_text(encoding='utf-8'))
+entries=[]
+for ident in ids:
+    if not re.fullmatch(r'[a-zA-Z0-9_-]+',ident): raise ValueError('Invalid project ID')
+    path=root/'content/projects'/ident/'project.json'
+    p=json.loads(path.read_text(encoding='utf-8'))
+    entries.append({**{k:p.get(k,'') for k in ('title','category','status','summary','cover')}, 'projectFile':path.relative_to(root).as_posix()})
+(root/'projects.js').write_text('window.PORTFOLIO_PROJECTS = '+json.dumps(entries,ensure_ascii=True)+';\n',encoding='utf-8')
