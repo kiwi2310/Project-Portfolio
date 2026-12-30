@@ -1,0 +1,1 @@
+Create a folder for each project. Copy project-template.txt into it and rename to project.md. Use simple filenames without spaces. Put photos and GLB models in that folder. Only project.md files in subfolders are published as projects.

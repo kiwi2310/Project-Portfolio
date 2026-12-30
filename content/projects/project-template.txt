@@ -1,0 +1,15 @@
+title: My project
+category: Mechanical
+status: In progress
+summary: Write your own summary.
+tools:
+cover:
+---
+## Overview
+Write your own text here.
+
+## Design
+Add your own explanation.
+
+## Results
+Write your results here.

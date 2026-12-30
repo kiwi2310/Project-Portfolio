@@ -19,7 +19,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - run: mkdir -p public && cp index.html style.css site.js projects.js public/
+      - run: python3 build.py
+      - run: mkdir -p public && cp index.html style.css site.js blocks.js projects.js content.generated.js public/ && cp -r content public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
